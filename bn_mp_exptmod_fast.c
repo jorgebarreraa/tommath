@@ -1,5 +1,5 @@
 #include <tommath_private.h>
-#ifdef BN_MP_EXPTMOD_FAST_C
+#if defined(ALL_FUNCTIONS) || defined(BN_MP_EXPTMOD_FAST_C)
 /* LibTomMath, multiple-precision integer library -- Tom St Denis
  *
  * LibTomMath is a library that provides multiple-precision
@@ -29,6 +29,14 @@
 #   define TAB_SIZE 256
 #endif
 
+#define BN_MP_MONTGOMERY_SETUP_C
+#define BN_FAST_MP_MONTGOMERY_REDUCE_C
+#define BN_MP_MONTGOMERY_REDUCE_C
+#define BN_MP_DR_SETUP_C
+#define BN_MP_DR_REDUCE_C
+#define BN_MP_REDUCE_2K_SETUP_C
+#define BN_MP_REDUCE_2K_C
+#define BN_MP_MONTGOMERY_CALC_NORMALIZATION_C
 int mp_exptmod_fast(const mp_int *G, const mp_int *X, const mp_int *P, mp_int *Y, int redmode)
 {
    mp_int  M[TAB_SIZE], res;

@@ -38,17 +38,17 @@ endif
 
 ifdef COMPILE_DEBUG
 #debug
-CFLAGS += -g3
+CFLAGS +=
 else
 
 ifdef COMPILE_SIZE
 #for size
-CFLAGS += -Os
+CFLAGS +=
 else
 
 ifndef IGNORE_SPEED
 #for speed
-CFLAGS += -O3 -funroll-loops
+CFLAGS += -funroll-loops
 
 #x86 optimizations [should be valid for any GCC install though]
 CFLAGS  += -fomit-frame-pointer

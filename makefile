@@ -13,7 +13,7 @@ ifndef LIBNAME
    LIBNAME=libtommath.a
 endif
 
-coverage: LIBNAME:=-Wl,--whole-archive $(LIBNAME)  -Wl,--no-whole-archive
+coverage: LIBNAME:=-Wl,--whole-archive $(LIBNAME) -fPIC -Wl,--no-whole-archive
 
 include makefile_include.mk
 

@@ -1,5 +1,6 @@
 #include <tommath_private.h>
-#ifdef BN_FAST_S_MP_MUL_DIGS_C
+
+#if defined(ALL_FUNCTIONS) || defined(BN_FAST_S_MP_MUL_DIGS_C)
 /* LibTomMath, multiple-precision integer library -- Tom St Denis
  *
  * LibTomMath is a library that provides multiple-precision

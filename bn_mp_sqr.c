@@ -1,5 +1,5 @@
 #include <tommath_private.h>
-#ifdef BN_MP_SQR_C
+#if defined(ALL_FUNCTIONS) || defined(BN_MP_SQR_C)
 /* LibTomMath, multiple-precision integer library -- Tom St Denis
  *
  * LibTomMath is a library that provides multiple-precision
@@ -16,6 +16,11 @@
  */
 
 /* computes b = a*a */
+
+#define BN_MP_TOOM_SQR_C
+#define BN_MP_KARATSUBA_SQR_C
+#define BN_FAST_S_MP_SQR_C
+#define BN_S_MP_SQR_C
 int mp_sqr(const mp_int *a, mp_int *b)
 {
    int     res;

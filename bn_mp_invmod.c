@@ -1,5 +1,5 @@
 #include <tommath_private.h>
-#ifdef BN_MP_INVMOD_C
+#if defined(ALL_FUNCTIONS) || defined(BN_MP_INVMOD_C)
 /* LibTomMath, multiple-precision integer library -- Tom St Denis
  *
  * LibTomMath is a library that provides multiple-precision
@@ -16,6 +16,9 @@
  */
 
 /* hac 14.61, pp608 */
+
+#define BN_FAST_MP_INVMOD_C
+#define BN_MP_INVMOD_SLOW_C
 int mp_invmod(const mp_int *a, const mp_int *b, mp_int *c)
 {
    /* b cannot be negative */

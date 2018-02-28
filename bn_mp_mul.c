@@ -1,5 +1,5 @@
 #include <tommath_private.h>
-#ifdef BN_MP_MUL_C
+#if defined(ALL_FUNCTIONS) || defined(BN_MP_MUL_C)
 /* LibTomMath, multiple-precision integer library -- Tom St Denis
  *
  * LibTomMath is a library that provides multiple-precision
@@ -16,6 +16,11 @@
  */
 
 /* high level multiplication (handles sign) */
+
+#define BN_MP_TOOM_MUL_C
+#define BN_MP_KARATSUBA_MUL_C
+#define BN_FAST_S_MP_MUL_DIGS_C
+#define BN_S_MP_MUL_DIGS_C
 int mp_mul(const mp_int *a, const mp_int *b, mp_int *c)
 {
    int     res, neg;

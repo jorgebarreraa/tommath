@@ -1,5 +1,5 @@
 #include <tommath_private.h>
-#ifdef BNCORE_C
+#if defined(ALL_FUNCTIONS) || defined(BNCORE_C)
 /* LibTomMath, multiple-precision integer library -- Tom St Denis
  *
  * LibTomMath is a library that provides multiple-precision

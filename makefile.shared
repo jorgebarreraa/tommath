@@ -46,7 +46,6 @@ bn_mp_toom_sqr.o bn_mp_toradix.o bn_mp_toradix_n.o bn_mp_to_signed_bin.o bn_mp_t
 bn_mp_to_unsigned_bin.o bn_mp_to_unsigned_bin_n.o bn_mp_unsigned_bin_size.o bn_mp_xor.o bn_mp_zero.o \
 bn_prime_tab.o bn_reverse.o bn_s_mp_add.o bn_s_mp_exptmod.o bn_s_mp_mul_digs.o bn_s_mp_mul_high_digs.o \
 bn_s_mp_sqr.o bn_s_mp_sub.o
-
 #END_INS
 
 objs: $(OBJECTS)
@@ -54,7 +53,7 @@ objs: $(OBJECTS)
 .c.o:
 	$(LTCOMPILE) $(CFLAGS) $(LDFLAGS) -o $@ -c $<
 
-LOBJECTS = $(OBJECTS:.o=.lo)
+LOBJECTS = $(OBJECTS:.o=.o)
 
 $(LIBNAME):  $(OBJECTS)
 	$(LT) --mode=link --tag=CC $(CC) $(LDFLAGS) $(LOBJECTS) -o $(LIBNAME) -rpath $(LIBPATH) -version-info $(VERSION_SO)
