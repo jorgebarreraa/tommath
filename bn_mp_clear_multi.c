@@ -1,5 +1,5 @@
-#include <tommath_private.h>
-#if defined(ALL_FUNCTIONS) || defined(BN_MP_CLEAR_MULTI_C)
+#include "tommath_private.h"
+#ifdef BN_MP_CLEAR_MULTI_C
 /* LibTomMath, multiple-precision integer library -- Tom St Denis
  *
  * LibTomMath is a library that provides multiple-precision
@@ -9,11 +9,9 @@
  * Michael Fromberger but has been written from scratch with
  * additional optimizations in place.
  *
- * The library is free for all purposes without any express
- * guarantee it works.
- *
- * Tom St Denis, tstdenis82@gmail.com, http://libtom.org
+ * SPDX-License-Identifier: Unlicense
  */
+
 #include <stdarg.h>
 
 void mp_clear_multi(mp_int *mp, ...)

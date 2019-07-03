@@ -1,5 +1,5 @@
-#include <tommath_private.h>
-#if defined(ALL_FUNCTIONS) || defined(BN_MP_EXPTMOD_C)
+#include "tommath_private.h"
+#ifdef BN_MP_EXPTMOD_C
 /* LibTomMath, multiple-precision integer library -- Tom St Denis
  *
  * LibTomMath is a library that provides multiple-precision
@@ -9,10 +9,7 @@
  * Michael Fromberger but has been written from scratch with
  * additional optimizations in place.
  *
- * The library is free for all purposes without any express
- * guarantee it works.
- *
- * Tom St Denis, tstdenis82@gmail.com, http://libtom.org
+ * SPDX-License-Identifier: Unlicense
  */
 
 
@@ -21,15 +18,6 @@
  * embedded in the normal function but that wasted alot of stack space
  * for nothing (since 99% of the time the Montgomery code would be called)
  */
-
-#define BN_MP_REDUCE_IS_2K_L_C
-#define BN_MP_REDUCE_2K_L_C
-#define BN_S_MP_EXPTMOD_C
-#define BN_MP_DR_IS_MODULUS_C
-#define BN_MP_REDUCE_IS_2K_C
-#define BN_MP_EXPTMOD_FAST_C
-#define BN_MP_INVMOD_C
-
 int mp_exptmod(const mp_int *G, const mp_int *X, const mp_int *P, mp_int *Y)
 {
    int dr;
