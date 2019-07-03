@@ -56,3 +56,7 @@ test_*.txt
 *.asc
 *.tar.xz
 *.zip
+
+.idea/
+cmake-build-*/
+out/

@@ -1,7 +1,6 @@
 cmake_minimum_required(VERSION 3.6)
 project(libtommath)
 
-set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -shared")
 set(CMAKE_INCLUDE_CURRENT_DIR ON)
 
 set(SOURCE_FILES
