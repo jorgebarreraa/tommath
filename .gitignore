@@ -77,3 +77,5 @@ test_*.txt
 *.asc
 *.tar.xz
 *.zip
+
+.build_*.txt
