@@ -1,2 +1,4 @@
-Options: 
-CMake: 3.8.2@/home/wolverindev/Jetbrains/clion-2017.2.3/bin/cmake/bin/cmake
+ToolSet: 15.0 (local)@C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise
+Options: msvc.arch=amd64
+
+Options:
